@@ -1,0 +1,8 @@
+/*
+  X-Frame-Options: SAMEORIGIN
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+
+/assets/pdfs/*
+  X-Frame-Options: SAMEORIGIN
+  Content-Type: application/pdf
